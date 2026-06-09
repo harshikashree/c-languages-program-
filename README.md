@@ -43,8 +43,11 @@ used the Unix operation system.
            ↓↓
         Compiler
             ↓↓Assembly Code
+
         Assembler
+
 Libraries→→↓↓Object Code
+
         Link Editor
             ↓↓
        Executable Code
